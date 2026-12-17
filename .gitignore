@@ -1,0 +1,6 @@
+node_modules/
+out/
+public/mix.wav
+voice/mix_raw.wav
+voice/stems/
+.env
